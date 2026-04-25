@@ -307,6 +307,7 @@ Please take a quick look at the [contribution guidelines](/contributing.md) firs
 * :octocat: [AWS CDK](https://github.com/aws/aws-cdk) - Cloud Development Kit for defining cloud infrastructure in TypeScript
 * :octocat: [Pulumi](https://github.com/pulumi/pulumi) - Infrastructure as Code using TypeScript, JavaScript, Python, Go, and .NET
 * :octocat: [Backstage](https://github.com/backstage/backstage) - Platform for building developer portals, written in TypeScript
+* :octocat: [KubeStellar Console](https://github.com/kubestellar/console) - AI-powered multi-cluster Kubernetes dashboard built with React and TypeScript, featuring real-time observability and CNCF integrations
 
 ### Back-end API
 * :octocat: [Actio](https://github.com/crufters/actio/) - The Node.js framework for monoliths and microservices.
